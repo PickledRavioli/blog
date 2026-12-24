@@ -1,7 +1,7 @@
 ---
 title: Making this blog
 description: Surprisingly, it's not hard
-slug: broken-dehumidifer
+slug: making-this-blog
 date: 2026-10-23 09:00:00+0000
 image: cover.jpg
 categories:
