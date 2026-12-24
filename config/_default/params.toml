@@ -10,16 +10,16 @@ favicon        = "img/favicon.png"
 SortBy              = "default"
 
 [footer]
-    since      = 2020
+    since      = 2026
     customText = ""
 
 [dateFormat]
-    published   = ":date_full"
-    lastUpdated = ":date_full"
+    published   = ":date_medium"
+    lastUpdated = ":date_medium"
 
 [sidebar]
-    emoji    = "🍥"
-    subtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    emoji    = "💡"
+    subtitle = "Electronics Engineer"
     avatar   = "img/avatar.png"
 
 [article]
@@ -40,18 +40,18 @@ SortBy              = "default"
     ]
     page = [{ type = "toc" }]
 
-[opengraph.twitter]
-    site = ""
-    card = "summary_large_image"
+# [opengraph.twitter]
+#     site = ""
+#     card = "summary_large_image"
 
 [colorScheme]
     toggle  = true
     default = "auto"
 
 ## Comments
-[comments]
-    enabled  = false
-    provider = "disqus"
+# [comments]
+#     enabled  = false
+#     provider = "disqus"
 
     # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
     # Copy the configurations you need from there and paste it here.
