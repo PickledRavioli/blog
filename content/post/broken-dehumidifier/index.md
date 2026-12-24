@@ -3,11 +3,12 @@ title: Trying to fix a broken dehumidifier
 description: What's there to lose?
 slug: broken-dehumidifer
 date: 2026-10-26 20:00:00+0000
-image: broken-dehumidifer-cover.png
+image: cover.jpg
 categories:
     - DIY
 tags:
     - DIY
+    - repair
 weight: 1       # You can add weight to some posts to override the default sorting (date descending)
 ---
 
