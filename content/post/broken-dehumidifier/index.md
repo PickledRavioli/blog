@@ -24,13 +24,13 @@ Before even powering it on, I went for the first most obvious check: the fuse. A
 
 [image of top screen turning on]
 
-Success? Was the previous owner doing something wrong, or does it just magically work again? It's something I see often at Repair Cafés, where devices start magically working after being threatened with disassembly. Sort of like humans, I suppose. 
+Success? Was the previous owner doing something wrong, or does it just magically work again? It's something I see often at Repair Cafés, where devices start magically working after being threatened with disassembly. Sort of like humans, I suppose.
 
 I decided to leave it running for over an hour in a room with damp washing. The display appeared to show a value which is probably the humidity; I had no way to check if the value was correct, but it seemed plausible. I switched between "DRY" mode, which was somehow best for drying clothes, and the standard dehumidify mode, which defaults to 40%RH. After over an hour, there was not a single drop of water collected. Time to open it up.
 
 [images?]
 
-By removing the screws around the frame, I was able to pry off the front plastic panel and a few plastic clips enjoyed it so much they decided to thank me by pinging under my desk, never to be seen again. 
+By removing the screws around the frame, I was able to pry off the front plastic panel and a few plastic clips enjoyed it so much they decided to thank me by pinging under my desk, never to be seen again.
 
 ![Front of disassembled dehumidifier](images/dehumidifer_front_disassembled.jpg)
 
@@ -42,13 +42,13 @@ My first port of call is to have a rummage around the electronics to see if anyt
 
 After the unit is on for a minute or two, I hear a click and a low hum/rumble from the compressor and a few seconds later it clicks off again. Okay, sounds like a relay is in control. There are relays on the board, one of which connects the compressor to mains. To check if it's the controller board incorrectly switching off the compressor, I soldered the switching terminals together as a way to continuously run the compressor.
 
-Upon reconnecting the unit to mains, the compressor turns on after a few minutes but shuts off again after a few seconds, just like before. A search of the compressor on the label quickly shows that it is [this](https://www.bossgoo.com/product-detail/r290-1-4hp-chest-freezer-refrigerator-64962443.html) model, using R290 refrigerant gas. Inside a little black box on the side is an overload protector, a starting relay, and potentially a capacitor. 
+Upon reconnecting the unit to mains, the compressor turns on after a few minutes but shuts off again after a few seconds, just like before. A search of the compressor on the label quickly shows that it is [this](https://www.bossgoo.com/product-detail/r290-1-4hp-chest-freezer-refrigerator-64962443.html) model, using R290 refrigerant gas. Inside a little black box on the side is an overload protector, a starting relay, and potentially a capacitor.
 
 [image of compressor diagram and of the compressor in the unit]
 
 That internal relay must be the one that is switching off the compressor before it can start properly working. I would love to get inside to check it out and maybe replace some components, but it is in such an awkward location I can't get to it. There is no way to remove the plastic housing around it without disassembling the whole refrigeration loop. Annoying.
 
-Another common issue with refrigeration is that the internal refrigerant gas can slowly leak, leading to poor or even no refrigeration after some time. The previous owner said they have used it for almost two years without issue so maybe a slow leak could be the culprit. But surely if the gas in the loop was low, the compressor can still run without shutting off? 
+Another common issue with refrigeration is that the internal refrigerant gas can slowly leak, leading to poor or even no refrigeration after some time. The previous owner said they have used it for almost two years without issue so maybe a slow leak could be the culprit. But surely if the gas in the loop was low, the compressor can still run without shutting off?
 
 Wrong. Maybe. The compressor gets warm during operation and the internet tells me it is normal. How warm for how normal? It could be an internal temperature switch that shuts off the power; is the temperature switch faulty or is the compressor actually overheating? In a way I hope it is the (inaccessible) temperature switch that is causing the issues, as the refrigerant gas can be quite expensive considering that new dehumidifiers aren't much more.
 
