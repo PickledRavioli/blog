@@ -16,7 +16,7 @@ This past weekend I spotted a dehumidifier on my local [Freecyle.org](https://fr
 
 As an engineer by trade and a monthly volunteer at the local [Repair Café](https://www.repaircafe.org/en/), I couldn't help myself but wonder: what was actually broken? Is it a simple fix? To nobody's surprise, I was on my way to pick it up from the owner's porch the next day.
 
-[image of whole unit]
+![Front of dehumidifer](images/dehumidifier_front.jpg)
 
 So there it is. A HOMCOM 20L/Day 6000mL dehumidifier. I had actually been thinking of getting one, as now it's becoming a bit nippy in the UK, and it might probably help when drying clothes indoors. And this one cost over £100 when new! Lucky me (if it works...)!
 
@@ -32,7 +32,7 @@ I decided to leave it running for over an hour in a room with damp washing. The 
 
 By removing the screws around the frame, I was able to pry off the front plastic panel and a few plastic clips enjoyed it so much they decided to thank me by pinging under my desk, never to be seen again. 
 
-[image of bare front]
+![Front of disassembled dehumidifier](images/dehumidifer_front_disassembled.jpg)
 
 Et voilà. I hadn't ever thought how a dehumidifier actually works, however after looking at the insides and consulting some YouTube videos it is surprisingly simple. The big black sphere at the bottom is the compressor; it uses refrigerant gas to perform cooling, which is key for dehumidification. We all know when you blow warm air on a cold surface it creates condensation. A dehumidifier does that at a large scale by cooling the heat-sink stack so much that the surrounding air forms condensation, even if the air is only 10°C. The condensation is then collected in a tank at the bottom of the unit, which must be emptied periodically.
 
