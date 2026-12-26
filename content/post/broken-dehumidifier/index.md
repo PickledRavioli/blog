@@ -12,13 +12,17 @@ tags:
 weight: 1       # You can add weight to some posts to override the default sorting (date descending)
 ---
 
+## How it began
+
 This past weekend I spotted a dehumidifier on my local [Freecyle.org](https://freecycle.org/) page. It was listed as broken, and the owner didn't provide any more details on what "broken" actually meant. Any average scroller probably would have scrolled past, wondering why someone would give away something that doesn't work.
 
 As an engineer by trade and a monthly volunteer at the local [Repair Café](https://www.repaircafe.org/en/), I couldn't help myself but wonder: what was actually broken? Is it a simple fix? To nobody's surprise, I was on my way to pick it up from the owner's porch the next day.
 
-![Front of dehumidifer](images/dehumidifier_front.jpg)
+![Front of dehumidifer](images/dehumidifier_front.jpg?width=300)
 
 So there it is. A HOMCOM 20L/Day 6000mL dehumidifier. I had actually been thinking of getting one, as now it's becoming a bit nippy in the UK, and it might probably help when drying clothes indoors. And this one cost over £100 when new! Lucky me (if it works...)!
+
+## Fault finding...
 
 Before even powering it on, I went for the first most obvious check: the fuse. After popping open the little compartment, I tested it by holding my finger on one side and tap around on my phone screen with the other side. My phone responded to the touches, meaning the fuse was okay. While replacing the fuse would've been an easy fix, I was almost looking forward to having a dive around the internal electronics. But, before dismantling the unit, I plugged it into the wall to see if it actually did work or how it was actually broken (something I have been guilty of forgetting to do at Repair Cafés).
 
@@ -30,9 +34,11 @@ I decided to leave it running for over an hour in a room with damp washing. The 
 
 [images?]
 
+## Going deeper
+
 By removing the screws around the frame, I was able to pry off the front plastic panel and a few plastic clips enjoyed it so much they decided to thank me by pinging under my desk, never to be seen again.
 
-![Front of disassembled dehumidifier](images/dehumidifer_front_disassembled.jpg)
+![Front of disassembled dehumidifier](images/dehumidifer_front_disassembled.jpg?width=300)
 
 Et voilà. I hadn't ever thought how a dehumidifier actually works, however after looking at the insides and consulting some YouTube videos it is surprisingly simple. The big black sphere at the bottom is the compressor; it uses refrigerant gas to perform cooling, which is key for dehumidification. We all know when you blow warm air on a cold surface it creates condensation. A dehumidifier does that at a large scale by cooling the heat-sink stack so much that the surrounding air forms condensation, even if the air is only 10°C. The condensation is then collected in a tank at the bottom of the unit, which must be emptied periodically.
 
@@ -52,8 +58,20 @@ Another common issue with refrigeration is that the internal refrigerant gas can
 
 Wrong. Maybe. The compressor gets warm during operation and the internet tells me it is normal. How warm for how normal? It could be an internal temperature switch that shuts off the power; is the temperature switch faulty or is the compressor actually overheating? In a way I hope it is the (inaccessible) temperature switch that is causing the issues, as the refrigerant gas can be quite expensive considering that new dehumidifiers aren't much more.
 
-[comparison picture of R134a and R290 gases prices eBay]
+## A potential fix
+
+![Refrigerant gases on eBay](images/refrigerant_gases_ebay.jpg)
 
 The internet suggests that low refrigerant can not only cause poor performance, but also cause overheating in the compressor as the refrigerant plays a role in lubrication and cooling of the mechanical components.
 
-Is it worth it?
+### Is it worth it?
+
+Maybe, possibly. To try refilling the refrigerant gas would cost the price of the gas at around £35, which is slightly more expensive for R290, not factoring in the cost of the hardware to actually perform the refilling. When the price increases to £50+, is it now worth it to try and do a repair which isn't guaranteed? 
+
+Personally, that cost for an uncertain fix is a little too much to swallow for my current life standing when a new dehumidifier isn't much more. Plus, in all honesty, the dehumidifier is a little large for the size of the flat I live in. 
+
+Fortunately, one of my engineer friends happens to be interested in a dehumidifier and might have more tools and ideas on how to fix it. 
+
+So farewell my free dehumidifier: I have done some digging, found a potential fix, and handed it off to someone who has some more space for it. At least I have learned something.
+
+Until the next repair.
